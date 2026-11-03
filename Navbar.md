@@ -1,3 +1,3 @@
 **Authors:** TBD
 
-# Using the Navbar
+# Navbar
