@@ -7,3 +7,8 @@ Knowledge Is Power (KIP) is a web-based legal literacy platform that teaches ess
 KIP's goal is to help users recognize legally significant situations and understand the consequences of their choices, so they can make more informed decisions. Its two main components are interactive games: "Fact or Fiction?", a short-form game that tests common legal misconceptions, and "Choose Your Outcome", a longer branching scenario game. KIP also supports user accounts, learning topics, progress tracking, and game recommendations based on user performance.
 
 KIP is intended to benefit young adults through repeated, low-stakes practice, and to serve as a supplemental educational aid for parents, teachers, and school administrators.
+
+## Table of Contents
+
+- [Home](Home)
+- [References](References)
