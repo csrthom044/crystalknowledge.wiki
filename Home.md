@@ -11,4 +11,14 @@ KIP is intended to benefit young adults through repeated, low-stakes practice, a
 ## Table of Contents
 
 - [Home](Home)
+- [Creating an Account](Creating-an-Account)
+- [Signing In & Out](Signing-In-&-Out)
+- [Dashboard](Dashboard)
+- [Navbar](Navbar)
+- [Browsing and Choosing a Game](Browsing-and-Choosing-a-Game)
+- [Playing Fact of Fiction](Playing-Fact-of-Fiction)
+- [Playing Choose the Outcome](Playing-Choose-the-Outcome)
+- [Viewing Progress](Viewing-Progress)
+- [Changing Settings](Changing-Settings)
+- [Glossary](Glossary)
 - [References](References)
