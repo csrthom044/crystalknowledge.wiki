@@ -1,3 +1,0 @@
-**Authors:** TBD
-
-# Changing Settings
